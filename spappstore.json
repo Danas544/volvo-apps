@@ -1,0 +1,22 @@
+{
+  "format": 1,
+  "name": "Volvo LT programos",
+  "discoverable": false,
+  "maintainer": "Danas544",
+  "apps": [
+    {
+      "id": "0x000000C7",
+      "name": "Kuras LT",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Pigiausias ir artimiausias kuras Lietuvoje (95, dyzelinas), T8 įkrovimo vietos.",
+      "author": "Danas544",
+      "url": "packages/0x000000C7-0.1.0.zip",
+      "size": 2056123,
+      "sha256": "3f6e25ce8c2e5856bf128829550de23186a023e5575b3bd4350f01807b12a30d",
+      "ihu": [
+        "3.2"
+      ]
+    }
+  ]
+}
