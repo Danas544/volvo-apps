@@ -10,7 +10,7 @@ Homebrew: **Repositories → Add repository**, įrašyk `Danas544/volvo-apps`.
 
 | Programa | Ką daro | IHU | Kodas |
 |---|---|---|---|
-| Kuras LT | Pigiausias ir artimiausias kuras Lietuvoje, įkrovimo vietos | 3.2 | [kuras_app](https://github.com/Danas544/kuras_app) |
+| Kuras LT | Pigiausias ir artimiausias kuras Lietuvoje, mėgstamos degalinės, savo nuolaidos, įkrovimo vietos | 3.2 | [kuras_app](https://github.com/Danas544/kuras_app) |
 
 Neoficialios programos, naudoji savo rizika. Kiekvienos licencija yra jos pakete.
 

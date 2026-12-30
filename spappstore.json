@@ -7,15 +7,27 @@
     {
       "id": "0x000000C7",
       "name": "Kuras LT",
-      "version": "0.1.0",
-      "versionCode": 1,
-      "summary": "Pigiausias ir artimiausias kuras Lietuvoje (95, dyzelinas), T8 įkrovimo vietos.",
+      "version": "0.3.0",
+      "versionCode": 3,
+      "summary": "Pigiausias ir artimiausias kuras Lietuvoje, mėgstamos degalinės, savo nuolaidos, įkrovimo vietos.",
       "author": "Danas544",
-      "url": "packages/0x000000C7-0.1.0.zip",
-      "size": 2056123,
-      "sha256": "3f6e25ce8c2e5856bf128829550de23186a023e5575b3bd4350f01807b12a30d",
+      "url": "packages/0x000000C7-0.3.0.zip",
+      "size": 2163460,
+      "sha256": "edbdcf98d498e64688115e848f439aa50abd302a433d11e95ce21e6e16e8b7c3",
       "ihu": [
         "3.2"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "versionCode": 1,
+          "url": "packages/0x000000C7-0.1.0.zip",
+          "size": 2056123,
+          "sha256": "3f6e25ce8c2e5856bf128829550de23186a023e5575b3bd4350f01807b12a30d",
+          "ihu": [
+            "3.2"
+          ]
+        }
       ]
     }
   ]
