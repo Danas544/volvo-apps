@@ -7,15 +7,27 @@
     {
       "id": "0x000000C8",
       "name": "Knygelė",
-      "version": "0.1.0",
-      "versionCode": 1,
+      "version": "0.2.0",
+      "versionCode": 2,
       "summary": "Automobilio knygelė: kada keisti tepalus, techninė apžiūra, draudimas, padangos ir išlaidos.",
       "author": "Danas544",
-      "url": "packages/0x000000C8-0.1.0.zip",
-      "size": 128497,
-      "sha256": "b7f31854f8d4d5e0af912d1cadcd36791716ec619807e10a4f98166826b2323f",
+      "url": "packages/0x000000C8-0.2.0.zip",
+      "size": 442801,
+      "sha256": "afbf4faa1857130daff3ee35e78a27a84429ded335b6fec5c83d75aeaf48c357",
       "ihu": [
         "3.2"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "versionCode": 1,
+          "url": "packages/0x000000C8-0.1.0.zip",
+          "size": 128497,
+          "sha256": "b7f31854f8d4d5e0af912d1cadcd36791716ec619807e10a4f98166826b2323f",
+          "ihu": [
+            "3.2"
+          ]
+        }
       ]
     },
     {
