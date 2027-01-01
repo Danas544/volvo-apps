@@ -21,17 +21,27 @@
     {
       "id": "0x000000C7",
       "name": "Kuras LT",
-      "version": "0.3.0",
-      "versionCode": 3,
+      "version": "0.4.0",
+      "versionCode": 4,
       "summary": "Pigiausias ir artimiausias kuras Lietuvoje, mėgstamos degalinės, savo nuolaidos, įkrovimo vietos.",
       "author": "Danas544",
-      "url": "packages/0x000000C7-0.3.0.zip",
-      "size": 2163460,
-      "sha256": "edbdcf98d498e64688115e848f439aa50abd302a433d11e95ce21e6e16e8b7c3",
+      "url": "packages/0x000000C7-0.4.0.zip",
+      "size": 2165265,
+      "sha256": "6a6bbdcb4020605dcc6ed6a16008f1bd43a5a2a2dfa8d1e6f0fa63b80a897081",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.3.0",
+          "versionCode": 3,
+          "url": "packages/0x000000C7-0.3.0.zip",
+          "size": 2163460,
+          "sha256": "edbdcf98d498e64688115e848f439aa50abd302a433d11e95ce21e6e16e8b7c3",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.1.0",
           "versionCode": 1,
