@@ -7,17 +7,27 @@
     {
       "id": "0x000000C8",
       "name": "Knygelė",
-      "version": "0.3.0",
-      "versionCode": 3,
+      "version": "0.4.0",
+      "versionCode": 4,
       "summary": "Automobilio knygelė: kada keisti tepalus, techninė apžiūra, draudimas, padangos ir išlaidos.",
       "author": "Danas544",
-      "url": "packages/0x000000C8-0.3.0.zip",
-      "size": 447546,
-      "sha256": "46567b88fb9e1fed40d8ed66a75ee6edd76135ee9da1622cd2d041bcbc420fe6",
+      "url": "packages/0x000000C8-0.4.0.zip",
+      "size": 450600,
+      "sha256": "abeb21a73176b8d714e6279a89487d16961867a80ad0c0a1f09d31971c62d5ed",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.3.0",
+          "versionCode": 3,
+          "url": "packages/0x000000C8-0.3.0.zip",
+          "size": 447546,
+          "sha256": "46567b88fb9e1fed40d8ed66a75ee6edd76135ee9da1622cd2d041bcbc420fe6",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.2.0",
           "versionCode": 2,
@@ -43,17 +53,27 @@
     {
       "id": "0x000000C7",
       "name": "Kuras LT",
-      "version": "0.4.0",
-      "versionCode": 4,
+      "version": "0.5.0",
+      "versionCode": 5,
       "summary": "Pigiausias ir artimiausias kuras Lietuvoje, mėgstamos degalinės, savo nuolaidos, įkrovimo vietos.",
       "author": "Danas544",
-      "url": "packages/0x000000C7-0.4.0.zip",
-      "size": 2165265,
-      "sha256": "6a6bbdcb4020605dcc6ed6a16008f1bd43a5a2a2dfa8d1e6f0fa63b80a897081",
+      "url": "packages/0x000000C7-0.5.0.zip",
+      "size": 2169115,
+      "sha256": "c0596050af6029912d7c8f4c7471c3552eb694a2d346a229f21f6d5b56890115",
       "ihu": [
         "3.2"
       ],
       "versions": [
+        {
+          "version": "0.4.0",
+          "versionCode": 4,
+          "url": "packages/0x000000C7-0.4.0.zip",
+          "size": 2165265,
+          "sha256": "6a6bbdcb4020605dcc6ed6a16008f1bd43a5a2a2dfa8d1e6f0fa63b80a897081",
+          "ihu": [
+            "3.2"
+          ]
+        },
         {
           "version": "0.3.0",
           "versionCode": 3,
@@ -74,6 +94,20 @@
             "3.2"
           ]
         }
+      ]
+    },
+    {
+      "id": "0x00000072",
+      "name": "Skydelis",
+      "version": "0.1.0",
+      "versionCode": 1,
+      "summary": "Savo vaizdas už vairo, kol automobilis stovi: laikrodis su saulės eiga, sąnaudos, pigiausias kuras, tepalai ir terminai.",
+      "author": "Danas544",
+      "url": "packages/0x00000072-0.1.0.zip",
+      "size": 3054325,
+      "sha256": "25d082571aa59a5bb4e30ff39130f433ad495fb6d25ab8d5b50fe60f6342e56d",
+      "ihu": [
+        "3.2"
       ]
     }
   ]
