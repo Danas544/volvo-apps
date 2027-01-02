@@ -9,12 +9,14 @@
       "name": "Knygelė",
       "version": "0.5.0",
       "versionCode": 5,
-      "summary": "Automobilio knygelė: kada keisti tepalus, techninė apžiūra, draudimas, padangos ir išlaidos.",
+      "summary": "Automobilio knygelė: kada keisti tepalus, techninė apžiūra, draudimas, padangos ir išlaidos. Su IHU 3.0 ir 3.1 automobilyje nebandyta.",
       "author": "Danas544",
       "url": "packages/0x000000C8-0.5.0.zip",
       "size": 456974,
       "sha256": "0c9d4d2c84c655151f089540589ca9057ffac789cf3d386899cbf012760ed243",
       "ihu": [
+        "3.0",
+        "3.1",
         "3.2"
       ],
       "versions": [
@@ -65,12 +67,14 @@
       "name": "Kuras LT",
       "version": "0.5.0",
       "versionCode": 5,
-      "summary": "Pigiausias ir artimiausias kuras Lietuvoje, mėgstamos degalinės, savo nuolaidos, įkrovimo vietos.",
+      "summary": "Pigiausias ir artimiausias kuras Lietuvoje, mėgstamos degalinės, savo nuolaidos, įkrovimo vietos. Su IHU 3.0 ir 3.1 automobilyje nebandyta.",
       "author": "Danas544",
       "url": "packages/0x000000C7-0.5.0.zip",
       "size": 2169115,
       "sha256": "c0596050af6029912d7c8f4c7471c3552eb694a2d346a229f21f6d5b56890115",
       "ihu": [
+        "3.0",
+        "3.1",
         "3.2"
       ],
       "versions": [
